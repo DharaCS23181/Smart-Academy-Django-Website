@@ -1,0 +1,205 @@
+/* style.css - UPDATED to match screenshots' exact colors */
+
+/* Palette (from screenshots) */
+:root{
+  --brand-1: #520587;    /* primary purple (navbar/footer/buttons) */
+  --brand-2: #7849a2;    /* accent purple (gradients) */
+  --brand-blue: #193ab7; /* deep blue (accents) */
+  --bg-light-1: #e1e8fa; /* page background top */
+  --bg-light-2: #e3ecfd; /* page background bottom */
+  --muted: #a6a7ad;      /* secondary text */
+}
+
+/* Reset + base */
+* { box-sizing: border-box; }
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(180deg, var(--bg-light-1) 0%, var(--bg-light-2) 100%);
+  color: #222;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+/* Override Bootstrap primary (so <nav class="bg-primary"> and .btn-primary match screenshots) */
+.bg-primary {
+  background: linear-gradient(90deg, var(--brand-1), var(--brand-2)) !important;
+  color: #fff !important;
+  border: 0;
+}
+
+/* Navbar specifics */
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  color: #fff !important;
+}
+.nav-link {
+  color: rgba(255,255,255,0.9) !important;
+  font-weight: 500;
+}
+.nav-link:hover,
+.nav-link:focus {
+  color: #fff !important;
+  opacity: .95;
+}
+.nav-link.active {
+  color: #fff !important;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+/* Primary button */
+.btn-primary {
+  background: linear-gradient(90deg, var(--brand-1), var(--brand-2));
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  box-shadow: 0 6px 18px rgba(82,5,135,0.15);
+}
+.btn-primary:hover,
+.btn-primary:focus {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 26px rgba(82,5,135,0.18);
+}
+
+/* Optional CTA (warning) - keep visible but styled to fit palette */
+.btn-warning {
+  background: #ffd966;
+  color: #2b2b2b;
+  font-weight: 600;
+  border: none;
+}
+.btn-warning:hover { filter: brightness(.98); }
+
+/* Hero section (keeps your original layout but tuned colors) */
+.hero {
+  background: linear-gradient(180deg, rgba(255,255,255,0.00) 0%, rgba(255,255,255,0.00) 100%);
+  padding: 60px 0;
+}
+.hero .hero-text h1 {
+  font-size: clamp(1.6rem, 3.2vw, 2.4rem);
+  color: #0e0e12;
+  font-weight: 700;
+}
+.hero .hero-text p { color: var(--muted); }
+
+/* Card appearance (features + pricing) */
+.card {
+  border-radius: 12px;
+  transition: transform .18s ease, box-shadow .18s ease;
+  overflow: hidden;
+}
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 40px rgba(34,34,34,0.08);
+}
+.card .card-img-top {
+  background: linear-gradient(45deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));
+  padding: 18px;
+  object-fit: contain;
+}
+
+/* Highlighted pricing card border */
+.card.border-primary {
+  border: 2px solid rgba(120,73,162,0.18) !important;
+}
+
+/* Card titles and text */
+.card-title { font-weight: 600; color: #111; }
+.card-text { color: var(--muted); font-size: .95rem; }
+
+/* Footer */
+/* Footer */
+.footer {
+  background: var(--brand-1);
+  color: #fff;
+  padding: 50px 0 20px;
+  font-size: 0.95rem;
+}
+
+.footer h6 {
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.footer p {
+  margin-bottom: 10px;
+  opacity: 0.9;
+}
+
+.footer a {
+  color: rgba(255,255,255,0.85);
+  text-decoration: none;
+}
+.footer a:hover { color: #fff; }
+
+/* Social icons */
+.footer .social {
+  background: #ff6a00; /* orange like screenshot */
+  color: #fff;
+  font-size: 1.1rem;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: all .3s ease;
+}
+.footer .social:hover { background: #ff8533; }
+
+/* Support button */
+.btn-support {
+  background: #7b2ff7;
+  color: #fff;
+  font-weight: 500;
+  padding: 8px 16px;
+  border-radius: 30px;
+  display: inline-block;
+  text-decoration: none;
+}
+.btn-support:hover { background: #9d52ff; }
+
+
+/* Small screen tweaks */
+@media (max-width: 991px){
+  .hero { padding: 40px 0; text-align: center; }
+  .hero img { max-width: 70%; margin: 20px auto 0; display: block; }
+}
+
+/* Minor helpers */
+.text-muted-custom { color: var(--muted); }
+
+/* Make footer stick to bottom when content is short */
+html, body {
+  height: 100%;
+}
+body {
+  display: flex;
+  flex-direction: column;
+}
+main {
+  flex: 1; /* pushes footer down */
+}
+
+/* Pricing Cards */
+/* Pricing Section */
+.pricing-card-title {
+  font-size: 2.5rem;
+  margin: 0.5rem 0;
+}
+
+.card-header {
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #ddd;
+}
+
+.card {
+  border-radius: 12px;
+}
+
+.card-body ul li {
+  text-align: left;
+  margin: 8px 0;
+  font-size: 0.95rem;
+}

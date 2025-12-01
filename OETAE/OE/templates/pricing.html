@@ -1,0 +1,69 @@
+{% extends "base.html" %}
+{% load static %}  {# ✅ Needed for static files #}
+{% block title %}Smart Academy - Pricing{% endblock %}
+
+{% block content %}
+<section class="container py-5">
+  <h2 class="text-center mb-5 fw-bold">Pricing Plans</h2>
+  <div class="row row-cols-1 row-cols-md-3 mb-3 text-center">
+    
+    <!-- Free Plan -->
+    <div class="col">
+      <div class="card mb-4 rounded-3 shadow-sm">
+        <div class="card-header py-3">
+          <h4 class="my-0 fw-bold">Free</h4>
+        </div>
+        <div class="card-body">
+          <h1 class="card-title pricing-card-title">$0<small class="text-muted fw-light">/mo</small></h1>
+          <ul class="list-unstyled mt-3 mb-4">
+            <li>✔ Access to basic courses</li>
+            <li>✔ Community support</li>
+            <li>✘ No certification</li>
+            <li>✘ Limited resources</li>
+          </ul>
+          <button type="button" class="w-100 btn btn-lg btn-primary">Sign up for free</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pro Plan -->
+    <div class="col">
+      <div class="card mb-4 rounded-3 shadow-sm border-primary">
+        <div class="card-header py-3 text-white bg-primary border-primary">
+          <h4 class="my-0 fw-bold">Pro</h4>
+        </div>
+        <div class="card-body">
+          <h1 class="card-title pricing-card-title">$49<small class="text-muted fw-light">/mo</small></h1>
+          <ul class="list-unstyled mt-3 mb-4">
+            <li>✔ All Free plan features</li>
+            <li>✔ Certification included</li>
+            <li>✔ Priority email support</li>
+            <li>✔ Access to premium resources</li>
+          </ul>
+          <button type="button" class="w-100 btn btn-lg btn-primary">Get started</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Enterprise Plan -->
+    <div class="col">
+      <div class="card mb-4 rounded-3 shadow-sm">
+        <div class="card-header py-3">
+          <h4 class="my-0 fw-bold">Enterprise</h4>
+        </div>
+        <div class="card-body">
+          <h1 class="card-title pricing-card-title">$99<small class="text-muted fw-light">/mo</small></h1>
+          <ul class="list-unstyled mt-3 mb-4">
+            <li>✔ All Pro features</li>
+            <li>✔ Dedicated mentor</li>
+            <li>✔ Custom integrations</li>
+            <li>✔ 24/7 phone support</li>
+          </ul>
+          <button type="button" class="w-100 btn btn-lg btn-primary">Contact us</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+{% endblock %}

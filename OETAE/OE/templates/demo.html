@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Smart Academy - Demo{% endblock %}
+
+{% block content %}
+<section class="container py-5">
+  <h2 class="text-center mb-4">Product Demo</h2>
+  <div class="card shadow-sm">
+    <img src="{% static 'image/demo.jpg' %}" class="card-img-top img-fluid mx-auto d-block" alt="Demo Preview" style="max-width:400px;">
+    <div class="card-body">
+      <p class="card-text">Experience the live demo of Smart Academy platform.</p>
+      <a href="#" class="btn btn-primary">Start Demo</a>
+    </div>
+  </div>
+</section>
+{% endblock %}
